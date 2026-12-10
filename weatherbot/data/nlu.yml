@@ -55,3 +55,22 @@ nlu:
       - Oh, sorry, in [Italy](GPE)
       - I mean in [Kempten](GPE)
       - I mean in [South Africa](GPE)
+
+  - intent: action_generalinfo
+    examples: |
+      - Tell me more about [Berlin](GPE)
+      - How is [London](GPE)
+      - Show me [Amsterdam](GPE)
+      - I wonder how [Bangalore](GPE) is
+      - I wonder how [San Diego](GPE) is
+      - Can you show me more of [Barbara](GPE)?
+      - Can you tell me something about [Graz](GPE)?
+      - info on [Munich](GPE)
+      - I want to know more about [Senegal](GPE)
+      - I want to know somthing about [Namibia](GPE)
+      - I want to know somthing about [Grand Canaria](GPE)
+      - tell me about [France](GPE)
+      - I need information
+      - Can you give some information
+      - Can you give more information
+      - Do you have more information
